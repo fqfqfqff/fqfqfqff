@@ -1,26 +1,40 @@
-<p align="center">
-  <img src="assets/hello.svg" width="420" alt="Hey, I'm kekch1">
-  <br>
-  <strong>Embedded C++ Developer</strong>
-</p>
+<img align="left" width="246" src="assets/mac.gif" alt="A rotating pixel computer">
 
-<p align="center">I build digital instrument clusters with Qt and QML, from simulated gauges to live CAN data.</p>
+### Hey!
 
-<p align="center">
-  <img src="assets/stack.svg" width="392" alt="C++, Qt, Python, Swift, Linux, Git and Embedded C">
-</p>
+👾 I’m **kekch1**.
 
-### Selected projects
+🛠️ I work with C++, STM32 and ESP32.
 
-<p align="center">
-  <a href="https://github.com/fqfqfqff/lada_cardashboard"><img width="49%" src="assets/vesta.svg" alt="LADA Vesta РІР‚вЂќ digital cluster with CAN and a simulator"></a>
-  <a href="https://github.com/fqfqfqff/car_dashboard"><img width="49%" src="assets/car.svg" alt="CarDashboard РІР‚вЂќ twin gauges built with QPainter"></a>
-  <a href="https://github.com/fqfqfqff/mathcad-prime-mcp"><img width="49%" src="assets/math.svg" alt="Mathcad Prime MCP РІР‚вЂќ worksheet automation in Python"></a>
-  <a href="https://github.com/fqfqfqff/still-snow"><img width="49%" src="assets/snow.svg" alt="Still Snow РІР‚вЂќ interactive snowfall for macOS"></a>
-</p>
+🚗 I build [**digital dashboards**](https://github.com/fqfqfqff/lada_cardashboard) with Qt, QML and CAN.
 
-### GitHub activity
+<img width="245" src="assets/stack.svg" alt="C++, Qt, Python, Swift, Linux, Git and Embedded C">
 
-![Contributions, active days and primary languages of public projects](assets/stats.svg)
+<br clear="left">
 
-![A snake tracing my GitHub contribution calendar](assets/activity.svg)
+#### ⚡ Stats
+
+<!-- stats:start -->
+Over the past year, I made **135 contributions** across **26 active days**.
+<!-- stats:end -->
+
+<details>
+<summary>Selected projects</summary>
+
+| Project | What it does |
+| --- | --- |
+| [LADA Vesta](https://github.com/fqfqfqff/lada_cardashboard) | A digital cluster that runs on a simulator or live CAN frames. |
+| [CarDashboard](https://github.com/fqfqfqff/car_dashboard) | Twin gauges drawn with QPainter and driven by Kvaser CANlib. |
+| [Mathcad Prime MCP](https://github.com/fqfqfqff/mathcad-prime-mcp) | Read and update Mathcad worksheets from an MCP client. |
+| [Still Snow](https://github.com/fqfqfqff/still-snow) | Snow that piles up on your Mac’s windows and follows your cursor. |
+
+</details>
+
+<details>
+<summary>Languages and contribution snake</summary>
+
+![Activity and languages](assets/stats.svg)
+
+![Contribution snake](assets/activity.svg)
+
+</details>

@@ -15,7 +15,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Save updated activity
         run: |
-          git add assets/activity.svg assets/stats.svg
+          git add README.md assets/activity.svg assets/stats.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

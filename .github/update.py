@@ -51,7 +51,7 @@ for i,(x,y) in enumerate(path):
     color=['#263142','#12594f','#15846e','#27b895','#59e5c4'][level]
     effect=''
     if level:
-        effect=f'<animate attributeName="fill" values="{color};#263142;{color};{color}" keyTimes="0;{(i+1.4)/(n+24):.6f};0.97;1" calcMode="discrete" dur="23s" repeatCount="indefinite"/>'
+        effect=f'<animate begin="-3s" attributeName="fill" values="{color};#263142;{color};{color}" keyTimes="0;{(i+1.4)/(n+24):.6f};0.97;1" calcMode="discrete" dur="23s" repeatCount="indefinite"/>'
     body+=f'<rect x="{x*16+2}" y="{y*16+2}" width="12" height="12" rx="3" fill="{color}">{effect}</rect>'
 route='M-14 8 '+' '.join(f'L{x*16+8} {y*16+8}' for x,y in path)+f' l30 0 h320'
 body+=f'<defs><path id="route" d="{route}"/></defs>'
@@ -59,3 +59,12 @@ for j in reversed(range(9)):
     body+=f'<rect x="-7" y="-7" width="14" height="14" rx="4" fill="{["#fbfcff","#d5dfff","#afc3ff","#94adff","#809cff","#7287ee","#696fd3","#615eba","#554fa3"][j]}"><animateMotion begin="{j*.056-3}s" dur="23s" repeatCount="indefinite"><mpath xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#route"/></animateMotion></rect>'
 save('activity',cols*16,112,body)
 
+
+# Keep the short summary and the expanded calendar in sync.
+readme = root.parent / 'README.md'
+active = sum(v > 0 for v in days.values())
+summary = f'Over the past year, I made **{total:,} contributions** across **{active} active days**.'
+updated, count = re.subn(r'(?<=<!-- stats:start -->).*?(?=<!-- stats:end -->)',
+                         chr(10) + summary + chr(10), readme.read_text(encoding='utf8'), flags=re.S)
+assert count == 1
+readme.write_text(updated, encoding='utf8')
