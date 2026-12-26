@@ -1,0 +1,23 @@
+name: Refresh public profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: python3 .github/update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save updated activity
+        run: |
+          git add assets/activity.svg assets/stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public activity and languages"
+          git push

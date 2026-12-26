@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="72" viewBox="0 0 510 72">
+<style>
+text{font:700 43px 'Courier New',monospace;fill:#162437}path{stroke:#00836f}
+@media(prefers-color-scheme:dark){text{fill:#f0f6fc}path{stroke:#59e5c4}}
+@media(prefers-reduced-motion:no-preference){#reveal{animation:typing 7s steps(15,end) infinite}#cursor{animation:blink 1s steps(2) infinite,move 7s steps(15,end) infinite}}
+@keyframes typing{0%{width:0}25%,94%{width:387px}100%{width:0}}
+@keyframes move{0%,100%{transform:translateX(-387px)}25%,94%{transform:translateX(0)}} @keyframes blink{50%{opacity:0}}
+</style>
+<clipPath id="line"><rect id="reveal" x="60" width="400" height="72"/></clipPath>
+<path d="M22 23l15 14-15 14" stroke-width="5" fill="none"/>
+<text x="60" y="51" clip-path="url(#line)">Hey, I'm kekch1</text>
+<path id="cursor" d="M455 55h26" stroke-width="5"/>
+</svg>
+
